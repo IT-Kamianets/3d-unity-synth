@@ -20,7 +20,7 @@ or add it to `Packages/manifest.json` of the game (pin a tag, never a branch):
 }
 ```
 
-The versions are the tags `v0.1.0`, `v<next>` and so on, listed on the [releases page](https://github.com/IT-Kamianets/3d-unity-synth/releases) with their changelog. Unity needs 6000.6 or newer.
+The versions are the tags `v0.1.0`, `v<next>` and so on, listed on the [releases page](https://github.com/IT-Kamianets/3d-unity-synth/releases) with their changelog. Unity needs 6000.7 or newer.
 
 ### Logic
 
