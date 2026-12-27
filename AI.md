@@ -2,7 +2,7 @@
 
 `com.itkamianets.3d-unity-synth` is procedural sound for games on the IT-Kamianets 3D Engine: short clips built from a function of time
 and a small sound board, so a game ships no audio files. It depends on no other package of ours. Namespace and
-assembly `ITKamianets.Engine.Synth` (Runtime only). Unity 6000.6. Version in `package.json`.
+assembly `ITKamianets.Engine.Synth` (Runtime only). Unity 6000.7. Version in `package.json`.
 
 ## Public API by file
 
@@ -37,7 +37,7 @@ assembly `ITKamianets.Engine.Synth` (Runtime only). Unity 6000.6. Version in `pa
 
 CI does not run Unity (no license): C# is not compiled and `Tests/` do not run there. CI checks the changeset,
 `package.json`, the `.meta` pairs and the release step. Compile and run the Test Runner (EditMode and PlayMode)
-in Unity 6000.6 before opening a pull request and say so in it.
+in Unity 6000.7 before opening a pull request and say so in it.
 
 ## Releasing
 
